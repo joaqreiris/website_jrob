@@ -101,4 +101,6 @@ El ES es la fuente de verdad del copy; EN y PT reflejan fielmente el ES.
 - Email: reiris.joaquin@gmail.com · Tel/WhatsApp: +971 50 150 5371
 - Base actual: Camboya · Pasaporte: Uruguay / Italia
   (la ciudad —Phnom Penh— se quitó del sitio a pedido; no volver a mostrarla)
-- Club actual: MOI Kompong Dewa FC (Premier League de Camboya), 2025–26
+- Club actual: MOI Kompong Dewa FC (Premier League de Camboya), 2025–26 —
+  rol: **Director de Rendimiento** (EN Performance Director · PT Diretor de Rendimento)
+- Cifras del Home: 9 clubes · **5 países** (UY, ES, IT, EAU, KH) · 12 temporadas
