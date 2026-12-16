@@ -78,7 +78,7 @@
             <li><a href="sobre-mi.html" data-i18n="nav.about">Sobre Mí</a></li>
             <li><a href="#academic" data-i18n="nav.academic">Formación</a></li>
             <li><a href="#experience" data-i18n="nav.experience">Experiencia</a></li>
-            <li><a href="#cases">Casos</a></li>
+            <li><a href="#cases" data-i18n="nav.cases">Casos</a></li>
             <li><a href="metodologia.html" data-i18n="nav.leadership">Metodología</a></li>
             <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
             <li><a href="#contact" class="btn-nav" data-i18n="nav.contact">Contacto</a></li>
@@ -169,7 +169,7 @@
                     <p class="description" data-i18n="academic.desc1">Profundización en la metodología del Entrenamiento Estructurado de Francisco Seirul·lo. Optimización del deportista como sistema complejo. 2019–2021.</p>
                 </div>
                 <div class="academic-card" data-aos="fade-up" data-aos-delay="100">
-                    <h3>Big Data &amp; Fútbol</h3>
+                    <h3 data-i18n="academic.kicker2">Big Data &amp; Fútbol</h3>
                     <p class="degree" data-i18n="academic.deg2">Máster en Big Data Aplicado al Entrenamiento en Fútbol</p>
                     <p class="description" data-i18n="academic.desc2">Universidad Católica de Murcia (UCAM). Analítica avanzada para la toma de decisiones basada en evidencia y rendimiento real. 2022–2023.</p>
                 </div>
@@ -235,15 +235,15 @@
                     <span class="exp-logo-c" data-i18n="country.uae">Emiratos Á. U.</span>
                     <span class="exp-logo-y">2024—25</span>
                 </div>
-                <div class="exp-logo" tabindex="0" data-club="Udinese Calcio" data-role-es="S&amp;C / Readaptador — 1.er Equipo" data-role-en="S&amp;C / Rehab — First Team" data-role-pt="S&amp;C / Readaptador — Time Principal">
-                    <img src="assets/squads/Udinese.png" alt="Udinese Calcio">
-                    <span class="exp-logo-c" data-i18n="country.italy">Italia</span>
-                    <span class="exp-logo-y">2022—23</span>
-                </div>
                 <div class="exp-logo" tabindex="0" data-club="Vélez Club de Fútbol" data-role-es="S&amp;C / Readaptador — 1.er Equipo" data-role-en="S&amp;C / Rehab — First Team" data-role-pt="S&amp;C / Readaptador — Time Principal">
                     <img src="assets/squads/Velez.png" alt="Vélez CF">
                     <span class="exp-logo-c" data-i18n="country.spain">España</span>
                     <span class="exp-logo-y">2023—24</span>
+                </div>
+                <div class="exp-logo" tabindex="0" data-club="Udinese Calcio" data-role-es="S&amp;C / Readaptador — 1.er Equipo" data-role-en="S&amp;C / Rehab — First Team" data-role-pt="S&amp;C / Readaptador — Time Principal">
+                    <img src="assets/squads/Udinese.png" alt="Udinese Calcio">
+                    <span class="exp-logo-c" data-i18n="country.italy">Italia</span>
+                    <span class="exp-logo-y">2022—23</span>
                 </div>
                 <div class="exp-logo" tabindex="0" data-club="San Bartolomé CF" data-role-es="Preparador Físico — 1.er Equipo" data-role-en="Fitness Coach — First Team" data-role-pt="Preparador Físico — Time Principal">
                     <img src="assets/squads/SanBartolome.png" alt="San Bartolomé CF">
@@ -255,15 +255,15 @@
                     <span class="exp-logo-c" data-i18n="country.uruguay">Uruguay</span>
                     <span class="exp-logo-y">2018—19</span>
                 </div>
-                <div class="exp-logo" tabindex="0" data-club="Canadian Soccer Club" data-role-es="Preparador Físico — 1.er Equipo" data-role-en="Fitness Coach — First Team" data-role-pt="Preparador Físico — Time Principal">
-                    <img src="assets/squads/Canadian.png" alt="Canadian Soccer Club">
-                    <span class="exp-logo-c" data-i18n="country.uruguay">Uruguay</span>
-                    <span class="exp-logo-y">2016—18</span>
-                </div>
                 <div class="exp-logo" tabindex="0" data-club="Carrasco Polo Club" data-role-es="Preparador Físico" data-role-en="Fitness Coach" data-role-pt="Preparador Físico">
                     <img src="assets/squads/Carrasco.png" alt="Carrasco Polo Club">
                     <span class="exp-logo-c" data-i18n="country.uruguay">Uruguay</span>
                     <span class="exp-logo-y">2018—19</span>
+                </div>
+                <div class="exp-logo" tabindex="0" data-club="Canadian Soccer Club" data-role-es="Preparador Físico — 1.er Equipo" data-role-en="Fitness Coach — First Team" data-role-pt="Preparador Físico — Time Principal">
+                    <img src="assets/squads/Canadian.png" alt="Canadian Soccer Club">
+                    <span class="exp-logo-c" data-i18n="country.uruguay">Uruguay</span>
+                    <span class="exp-logo-y">2016—18</span>
                 </div>
             </div>
         </div>
@@ -449,37 +449,6 @@
         const onScroll = () => nav.classList.toggle('scrolled', window.scrollY > 8);
         window.addEventListener('scroll', onScroll, { passive: true });
         onScroll();
-      });
-    </script>
-    <script>
-      document.getElementById('contact-form').addEventListener('submit', async function(e) {
-        e.preventDefault();
-        const btn    = this.querySelector('button[type="submit"]');
-        const status = document.getElementById('form-status');
-        btn.disabled = true;
-        btn.textContent = 'Enviando…';
-        status.className = 'form-status';
-        status.textContent = '';
-        try {
-          const res = await fetch('https://formspree.io/f/xqejrqgy', {
-            method: 'POST',
-            headers: { 'Accept': 'application/json' },
-            body: new FormData(this)
-          });
-          if (res.ok) {
-            status.className = 'form-status ok';
-            status.textContent = 'Mensaje enviado. Te responderé pronto.';
-            this.reset();
-          } else {
-            throw new Error();
-          }
-        } catch {
-          status.className = 'form-status err';
-          status.textContent = 'Error al enviar. Escríbeme directamente a reiris.joaquin@gmail.com';
-        } finally {
-          btn.disabled = false;
-          btn.textContent = 'Enviar mensaje';
-        }
       });
     </script>
     <!-- main.js original: dibuja el mapa mundial, gestiona idiomas, tooltips, modal y nodos del modelo holístico -->

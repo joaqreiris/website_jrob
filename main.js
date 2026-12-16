@@ -235,6 +235,23 @@ document.addEventListener("DOMContentLoaded", () => {
             "nav.experience": "Experiencia",
             "nav.leadership": "Metodología",
             "nav.contact": "Contacto",
+            "nav.cases": "Casos",
+            "academic.kicker2": "Big Data & Fútbol",
+            "about.act1_kicker": "Raíces",
+            "about.act1_title": "De Uruguay al mundo.",
+            "about.act2_kicker": "Convicción",
+            "about.act2_title": "Preparar desde el juego, no al margen de él.",
+            "about.act3_kicker": "Propósito",
+            "about.closing": "Inspirar <em>personas.</em><br>Construir <em>identidad.</em><br>Respirar <em>fútbol.</em>",
+            "struct.cond.node": "Condicional",
+            "struct.cogn.node": "Cognitiva",
+            "struct.coor.node": "Coordinativa",
+            "struct.soci.node": "Socio-afectiva",
+            "struct.emot.node": "Emotivo-volitiva",
+            "struct.crea.node": "Creativo-expresiva",
+            "form.sending": "Enviando…",
+            "form.ok": "Mensaje enviado. Te responderé pronto.",
+            "form.err": "Error al enviar. Escríbeme directamente a reiris.joaquin@gmail.com",
             "nav.blog": "Blog",
             "nav.back": "Volver al inicio",
             "hero.title": "GESTIÓN INTEGRAL DEL RENDIMIENTO",
@@ -246,12 +263,12 @@ document.addEventListener("DOMContentLoaded", () => {
             "about.title": "Joaquín Reiris",
             "about.p1": "Especialista en Alto Rendimiento con una visión amplia del entrenamiento en deportes de equipo. Mi filosofía se aleja del mecanicismo tradicional para entender al deportista como un sistema complejo y dinámico.",
             "about.p2": "Hacer uso de la complejidad, no buscando lo complicado si no como una ventana de oportunidad para dar herramientas de adaptación a cada deportista.",
-            "about.stat1_val": "+8",
-            "about.stat1_label": "Clubes Prof.",
-            "about.stat2_val": "+6",
+            "about.stat1_val": "9",
+            "about.stat1_label": "Clubes profesionales",
+            "about.stat2_val": "6",
             "about.stat2_label": "Países & Culturas",
-            "about.stat3_val": "+180",
-            "about.stat3_label": "Deportistas Entrenados",
+            "about.stat3_val": "12",
+            "about.stat3_label": "Temporadas en activo",
             "academic.subtitle": "Excelencia Académica",
             "academic.title": "Formación Especializada",
             "methods.subtitle": "Visión del Entrenamiento",
@@ -281,7 +298,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "lead.skill3_desc": "Transformar las crisis en oportunidades de crecimiento para el grupo.",
             "lead.skill4_title": "Cultura de Ganadores",
             "lead.skill4_desc": "Crear un ecosistema donde la excelencia sea el estándar y no la excepción.",
-            "contact.title": "¿Hablamos de rendimiento?",
+            "contact.title": "¿Hablamos de <span>rendimiento</span>?",
             "contact.p": "Contáctame para consultorías de Big Data, planes de preparación física o colaboraciones en clubes.",
             "contact.btn": "Enviar Mensaje",
             "data.subtitle": "Evidencia Científica",
@@ -350,7 +367,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "methods.cta": "Ver mi modelo de trabajo →",
             "methods.center": "Humano<br>Deportista",
             "quote.text": "Ciencia, sentido común y humanidad.",
-            "exp.desc": "Departamentos de rendimiento en cuatro continentes — desde la Serie A italiana hasta la Primera División de Emiratos Árabes Unidos.",
+            "exp.desc": "Departamentos de rendimiento en tres continentes — desde la Serie A italiana hasta la Primera División de Emiratos Árabes Unidos.",
             "country.cambodia": "Camboya",
             "country.uae": "Emiratos Á. U.",
             "country.italy": "Italia",
@@ -567,6 +584,23 @@ document.addEventListener("DOMContentLoaded", () => {
             "nav.experience": "Experience",
             "nav.leadership": "Methodology",
             "nav.contact": "Contact",
+            "nav.cases": "Case studies",
+            "academic.kicker2": "Big Data & Football",
+            "about.act1_kicker": "Roots",
+            "about.act1_title": "From Uruguay to the world.",
+            "about.act2_kicker": "Conviction",
+            "about.act2_title": "Training from the game, not apart from it.",
+            "about.act3_kicker": "Purpose",
+            "about.closing": "Inspire <em>people.</em><br>Build <em>identity.</em><br>Breathe <em>football.</em>",
+            "struct.cond.node": "Conditional",
+            "struct.cogn.node": "Cognitive",
+            "struct.coor.node": "Coordinative",
+            "struct.soci.node": "Socio-affective",
+            "struct.emot.node": "Emotive-volitional",
+            "struct.crea.node": "Creative-expressive",
+            "form.sending": "Sending…",
+            "form.ok": "Message sent. I'll get back to you soon.",
+            "form.err": "Couldn't send it. Email me directly at reiris.joaquin@gmail.com",
             "nav.blog": "Blog",
             "nav.back": "Back to home",
             "hero.title": "INTEGRAL PERFORMANCE MANAGEMENT",
@@ -578,12 +612,12 @@ document.addEventListener("DOMContentLoaded", () => {
             "about.title": "Joaquín Reiris",
             "about.p1": "High Performance Specialist with a broad vision of team sports training. My philosophy moves away from traditional mechanism to understand the athlete as a complex and dynamic system.",
             "about.p2": "Making use of complexity, not seeking the complicated, but as a window of opportunity to provide adaptation tools to each athlete.",
-            "about.stat1_val": "+8",
-            "about.stat1_label": "Prof. Clubs",
-            "about.stat2_val": "+6",
+            "about.stat1_val": "9",
+            "about.stat1_label": "Pro clubs",
+            "about.stat2_val": "6",
             "about.stat2_label": "Countries & Cultures",
-            "about.stat3_val": "+180",
-            "about.stat3_label": "Trained Athletes",
+            "about.stat3_val": "12",
+            "about.stat3_label": "Seasons in the job",
             "academic.subtitle": "Academic Excellence",
             "academic.title": "Specialized Training",
             "methods.subtitle": "Training Vision",
@@ -613,7 +647,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "lead.skill3_desc": "Transforming crises into growth opportunities for the group.",
             "lead.skill4_title": "Winning Culture",
             "lead.skill4_desc": "Creating an ecosystem where excellence is the standard and not the exception.",
-            "contact.title": "Shall we talk performance?",
+            "contact.title": "Shall we talk <span>performance</span>?",
             "contact.p": "Contact me for Big Data consulting, physical preparation plans or club collaborations.",
             "contact.btn": "Send Message",
             "data.subtitle": "Scientific Evidence",
@@ -682,7 +716,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "methods.cta": "See how I work →",
             "methods.center": "Human<br>Athlete",
             "quote.text": "Science, common sense and humanity.",
-            "exp.desc": "Performance departments across four continents — from the Italian Serie A to the UAE First Division.",
+            "exp.desc": "Performance departments across three continents — from the Italian Serie A to the UAE First Division.",
             "country.cambodia": "Cambodia",
             "country.uae": "U.A.E.",
             "country.italy": "Italy",
@@ -899,6 +933,23 @@ document.addEventListener("DOMContentLoaded", () => {
             "nav.experience": "Experiência",
             "nav.leadership": "Metodologia",
             "nav.contact": "Contato",
+            "nav.cases": "Casos",
+            "academic.kicker2": "Big Data & Futebol",
+            "about.act1_kicker": "Raízes",
+            "about.act1_title": "Do Uruguai para o mundo.",
+            "about.act2_kicker": "Convicção",
+            "about.act2_title": "Preparar a partir do jogo, não à margem dele.",
+            "about.act3_kicker": "Propósito",
+            "about.closing": "Inspirar <em>pessoas.</em><br>Construir <em>identidade.</em><br>Respirar <em>futebol.</em>",
+            "struct.cond.node": "Condicional",
+            "struct.cogn.node": "Cognitiva",
+            "struct.coor.node": "Coordenativa",
+            "struct.soci.node": "Socioafetiva",
+            "struct.emot.node": "Emotivo-volitiva",
+            "struct.crea.node": "Criativo-expressiva",
+            "form.sending": "Enviando…",
+            "form.ok": "Mensagem enviada. Responderei em breve.",
+            "form.err": "Erro ao enviar. Escreva-me diretamente para reiris.joaquin@gmail.com",
             "nav.blog": "Blog",
             "nav.back": "Voltar ao início",
             "hero.title": "GESTÃO INTEGRAL DO RENDIMENTO",
@@ -910,12 +961,12 @@ document.addEventListener("DOMContentLoaded", () => {
             "about.title": "Joaquín Reiris",
             "about.p1": "Especialista em Alto Rendimento com uma visão ampla do treinamento em esportes de equipe. Minha filosofia se afasta do mecanicismo tradicional para entender o atleta como um sistema complexo e dinâmico.",
             "about.p2": "Fazer uso da complexidade, não buscando o complicado, mas como uma janela de oportunidade para dar ferramentas de adaptação a cada atleta.",
-            "about.stat1_val": "+8",
-            "about.stat1_label": "Clubes Prof.",
-            "about.stat2_val": "+6",
+            "about.stat1_val": "9",
+            "about.stat1_label": "Clubes profissionais",
+            "about.stat2_val": "6",
             "about.stat2_label": "Países & Culturas",
-            "about.stat3_val": "+180",
-            "about.stat3_label": "Atletas Treinados",
+            "about.stat3_val": "12",
+            "about.stat3_label": "Temporadas em atividade",
             "academic.subtitle": "Excelência Acadêmica",
             "academic.title": "Formação Especializada",
             "methods.subtitle": "Visão do Treinamento",
@@ -945,8 +996,8 @@ document.addEventListener("DOMContentLoaded", () => {
             "lead.skill3_desc": "Transformar crises em oportunidades de crescimento para o grupo.",
             "lead.skill4_title": "Cultura Vencedora",
             "lead.skill4_desc": "Criar um ecossistema onde a excelência é o padrão e não a exceção.",
-            "contact.title": "Falamos de rendimento?",
-            "contact.p": "Entre em contato para consultorias de Big Data, planos de preparação física o colaborações em clubes.",
+            "contact.title": "Falamos de <span>rendimento</span>?",
+            "contact.p": "Entre em contato para consultorias de Big Data, planos de preparação física ou colaborações em clubes.",
             "contact.btn": "Enviar Mensagem",
             "data.subtitle": "Evidência Científica",
             "data.title": "Análise de Desempenho",
@@ -1014,7 +1065,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "methods.cta": "Ver meu modelo de trabalho →",
             "methods.center": "Humano<br>Atleta",
             "quote.text": "Ciência, senso comum e humanidade.",
-            "exp.desc": "Departamentos de rendimento em quatro continentes — desde a Serie A italiana até a Primeira Divisão dos Emirados Árabes Unidos.",
+            "exp.desc": "Departamentos de rendimento em três continentes — desde a Serie A italiana até a Primeira Divisão dos Emirados Árabes Unidos.",
             "country.cambodia": "Camboja",
             "country.uae": "Emirados Á. U.",
             "country.italy": "Itália",
@@ -1292,6 +1343,44 @@ document.addEventListener("DOMContentLoaded", () => {
         changeLanguage(lang);
     })();
 
+    // Formulario de contacto (Formspree) — sirve a todas las páginas
+    document.querySelectorAll("form.contact-form").forEach(form => {
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            const t = translations[document.documentElement.lang] || translations.es;
+            const btn = form.querySelector('button[type="submit"]');
+            let status = form.querySelector(".form-status");
+            if (!status) {
+                status = document.createElement("p");
+                status.className = "form-status";
+                status.setAttribute("aria-live", "polite");
+                form.appendChild(status);
+            }
+            const label = btn.innerHTML;
+            btn.disabled = true;
+            btn.textContent = t["form.sending"];
+            status.className = "form-status";
+            status.textContent = "";
+            try {
+                const res = await fetch("https://formspree.io/f/xqejrqgy", {
+                    method: "POST",
+                    headers: { "Accept": "application/json" },
+                    body: new FormData(form)
+                });
+                if (!res.ok) throw new Error(res.status);
+                status.className = "form-status ok";
+                status.textContent = t["form.ok"];
+                form.reset();
+            } catch (err) {
+                status.className = "form-status err";
+                status.textContent = t["form.err"];
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = label;
+            }
+        });
+    });
+
     // World Map Experience Data
     const experienceData = {
         "ES": {
@@ -1449,40 +1538,23 @@ document.addEventListener("DOMContentLoaded", () => {
 
     initMap();
 
-    // Navbar Scroll Effect
-    const navbar = document.querySelector(".navbar");
-    window.addEventListener("scroll", () => {
-        if (window.scrollY > 50) {
-            navbar.style.padding = "1rem 2rem";
-            navbar.style.background = "rgba(10, 10, 10, 0.95)";
-            navbar.style.boxShadow = "0 10px 30px rgba(0,0,0,0.5)";
-        } else {
-            navbar.style.padding = "1.5rem 2rem";
-            navbar.style.background = "rgba(10, 10, 10, 0.8)";
-            navbar.style.boxShadow = "none";
-        }
-    });
-
     // Mobile Menu Toggle
     const menuToggle = document.querySelector(".menu-toggle");
     const navLinks = document.querySelector(".nav-links");
     
-    if (menuToggle) {
-        menuToggle.addEventListener("click", () => {
-            navLinks.classList.toggle("mobile-active");
-            if (navLinks.classList.contains("mobile-active")) {
-                navLinks.style.display = "flex";
-                navLinks.style.flexDirection = "column";
-                navLinks.style.position = "absolute";
-                navLinks.style.top = "100%";
-                navLinks.style.left = "0";
-                navLinks.style.width = "100%";
-                navLinks.style.background = "var(--dark-bg)";
-                navLinks.style.padding = "2rem";
-            } else {
-                navLinks.style.display = "";
-            }
+    if (menuToggle && navLinks) {
+        menuToggle.setAttribute("role", "button");
+        menuToggle.setAttribute("tabindex", "0");
+        menuToggle.setAttribute("aria-expanded", "false");
+        const toggleMenu = (open) => {
+            const isOpen = navLinks.classList.toggle("mobile-active", open);
+            menuToggle.setAttribute("aria-expanded", String(isOpen));
+        };
+        menuToggle.addEventListener("click", () => toggleMenu());
+        menuToggle.addEventListener("keydown", (e) => {
+            if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggleMenu(); }
         });
+        navLinks.querySelectorAll("a").forEach(a => a.addEventListener("click", () => toggleMenu(false)));
     }
 
     // Smooth Scroll
@@ -1494,10 +1566,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 target.scrollIntoView({
                     behavior: "smooth"
                 });
-                if (navLinks && navLinks.classList.contains("mobile-active")) {
-                    navLinks.classList.remove("mobile-active");
-                    navLinks.style.display = "";
-                }
+                if (navLinks) navLinks.classList.remove("mobile-active");
             }
         });
     });

@@ -2003,7 +2003,7 @@ footer {
 }
 .p1 .principle-bg { background-image: url('assets/fotos/IMG_4376.JPG'); }
 .p2 .principle-bg { background-image: url('assets/fotos/IMG_6012.JPG'); }
-.p3 .principle-bg { background-image: url('assets/data_analysis_gps.png'); }
+.p3 .principle-bg { background-image: url('assets/data_analysis_gps.webp'); }
 .p4 .principle-bg { background-image: url('assets/fotos/IMG_6995.JPG'); }
 
 .back-link {
@@ -2363,4 +2363,74 @@ footer {
   .case-period { grid-column: 1 / -1; text-align: left; padding-left: calc(48px + 1.5rem); }
   .case-period-num { font-size: 1rem; }
   .case-body { grid-template-columns: 1fr; gap: 1.75rem; }
+}
+
+/* =========================================================
+   NAVBAR EN TABLET — hamburguesa hasta 1100px
+   (con 8 enlaces + idiomas la barra no entra en un iPad)
+   ========================================================= */
+@media (max-width: 1100px) {
+  .navbar { padding: 1rem 1.5rem; }
+  .menu-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px; height: 40px;
+    margin-left: 0.75rem;
+    border: 1px solid var(--line-2);
+    border-radius: var(--radius-sm);
+  }
+  .lang-switcher { margin-left: auto; }
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 0.75rem 1.5rem 1.5rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-links.mobile-active { display: flex; }
+  .nav-links li { display: block; }
+  .nav-links a {
+    display: block;
+    padding: 0.95rem 0.25rem;
+    font-size: 1rem;
+    border-bottom: 1px solid var(--line);
+    border-radius: 0;
+  }
+  .nav-links .btn-nav {
+    margin-top: 1rem;
+    text-align: center;
+    border-radius: 999px;
+    font-size: 0.95rem !important;
+    padding: 0.85rem 1.1rem !important;
+  }
+}
+
+/* Hero: oscurecer el lado del texto para que el titular se lea sobre la foto */
+.hero::after {
+  background:
+    linear-gradient(90deg, rgba(8,9,12,0.78) 0%, rgba(8,9,12,0.35) 45%, rgba(8,9,12,0) 70%),
+    linear-gradient(180deg, rgba(8,9,12,0.15) 0%, rgba(8,9,12,0.55) 60%, rgba(8,9,12,0.95) 100%);
+}
+@media (max-width: 1100px) {
+  /* en tablet el fondo fijo se ve recortado y se arrastra al hacer scroll */
+  .hero::before { background-attachment: scroll; background-position: 65% 35%; }
+}
+
+/* =========================================================
+   MOVIMIENTO REDUCIDO — respetar la preferencia del sistema
+   ========================================================= */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  [data-aos] { opacity: 1 !important; transform: none !important; }
+  .reveal-lines .line > span { transform: none !important; opacity: 1 !important; }
 }

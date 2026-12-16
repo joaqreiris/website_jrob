@@ -36,7 +36,7 @@
             <li><a href="sobre-mi.html" class="active" data-i18n="nav.about">Sobre Mí</a></li>
             <li><a href="index.html#academic" data-i18n="nav.academic">Formación</a></li>
             <li><a href="index.html#experience" data-i18n="nav.experience">Experiencia</a></li>
-            <li><a href="index.html#cases">Casos</a></li>
+            <li><a href="index.html#cases" data-i18n="nav.cases">Casos</a></li>
             <li><a href="metodologia.html" data-i18n="nav.leadership">Metodología</a></li>
             <li><a href="blog.html" data-i18n="nav.blog">Blog</a></li>
             <li><a href="#contact" class="btn-nav" data-i18n="nav.contact">Contacto</a></li>
@@ -45,6 +45,9 @@
             <button class="lang-btn active" data-lang="es">ES</button>
             <button class="lang-btn" data-lang="en">EN</button>
             <button class="lang-btn" data-lang="pt">PT</button>
+        </div>
+        <div class="menu-toggle" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
         </div>
     </nav>
 
@@ -97,10 +100,10 @@
             <article class="bio-act bio-act--img-right" data-aos="fade-up">
                 <header class="bio-act-head">
                     <span class="bio-act-num">01</span>
-                    <span class="bio-act-kicker">Raíces</span>
+                    <span class="bio-act-kicker" data-i18n="about.act1_kicker">Raíces</span>
                 </header>
                 <div class="bio-act-body">
-                    <h2 class="bio-act-title">De Uruguay al mundo.</h2>
+                    <h2 class="bio-act-title" data-i18n="about.act1_title">De Uruguay al mundo.</h2>
                     <div class="bio-act-text">
                         <p data-i18n="about.bio_p1">Crecí en Uruguay y, antes que nada, fui jugador. El fútbol fue lo mío desde muy chico, y estudiar Educación Física fue la manera de quedarme dentro del deporte cuando dejé de jugar: seguir, ahora desde el otro lado de la raya.</p>
                         <p data-i18n="about.bio_p1b">Siempre tuve la necesidad de dar un paso más, sobre todo en lo científico aplicado a los deportes de equipo. En algún momento entendí que lo que había aprendido era demasiado lineal para un juego que no lo es, y empecé a buscar una mirada más amplia y más profunda del entrenamiento.</p>
@@ -117,10 +120,10 @@
             <article class="bio-act bio-act--img-left" data-aos="fade-up">
                 <header class="bio-act-head">
                     <span class="bio-act-num">02</span>
-                    <span class="bio-act-kicker">Convicción</span>
+                    <span class="bio-act-kicker" data-i18n="about.act2_kicker">Convicción</span>
                 </header>
                 <div class="bio-act-body">
-                    <h2 class="bio-act-title">Preparar desde el juego, no al margen de él.</h2>
+                    <h2 class="bio-act-title" data-i18n="about.act2_title">Preparar desde el juego, no al margen de él.</h2>
                     <div class="bio-act-text">
                         <p data-i18n="about.bio_p2">La base de mi trabajo es una idea simple: la preparación física se piensa desde el juego. Lo físico no es un compartimento que se entrena en el gimnasio y luego se traslada a la cancha; nace del propio deporte y vuelve a él.</p>
                         <p data-i18n="about.bio_p3">El trabajo condicional aislado existe, pero como soporte: prepara y sostiene, no manda. Partir desde ahí me da tranquilidad, porque me deja el foco donde importa —mejorar al futbolista desde el fútbol— y no en pulir una condición física descontextualizada que después no aparece en el partido.</p>
@@ -136,7 +139,7 @@
             <article class="bio-act bio-act--img-right" data-aos="fade-up">
                 <header class="bio-act-head">
                     <span class="bio-act-num">03</span>
-                    <span class="bio-act-kicker">Propósito</span>
+                    <span class="bio-act-kicker" data-i18n="about.act3_kicker">Propósito</span>
                 </header>
                 <div class="bio-act-body">
                     <h2 class="bio-act-title" data-i18n="about.act3_title">Construir identidad y cultura de equipo.</h2>
@@ -281,7 +284,7 @@
     <!-- ============================== CIERRE EDITORIAL ============================== -->
     <section class="closing-line">
         <div class="container">
-            <p class="closing-text" data-aos="fade-up">
+            <p class="closing-text" data-aos="fade-up" data-i18n="about.closing">
                 Inspirar <em>personas.</em><br>
                 Construir <em>identidad.</em><br>
                 Respirar <em>fútbol.</em>
@@ -297,16 +300,25 @@
                     <h2 data-i18n="contact.title">¿Hablamos de <span>rendimiento</span>?</h2>
                     <p data-i18n="contact.p">Contáctame para consultorías de Big Data, planes de preparación física o colaboraciones en clubes.</p>
                     <div class="social-links">
-                        <a href="https://www.linkedin.com/in/joaquín-reiris-0b1b1b1b/" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.linkedin.com/in/joaquin-reiris-24b04ab2/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://www.instagram.com/jrob_performance/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
-                <form class="contact-form">
-                    <div class="form-group"><label>Nombre</label><input type="text" placeholder="Nombre completo" required></div>
-                    <div class="form-group"><label>Email</label><input type="email" placeholder="correo@dominio.com" required></div>
-                    <div class="form-group"><label>Mensaje</label><textarea placeholder="Cuéntame sobre el proyecto o club..." rows="4" required></textarea></div>
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="cf-name" data-i18n="form.name">Nombre</label>
+                        <input id="cf-name" name="name" type="text" placeholder="Nombre completo" data-i18n-ph="form.name_ph" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cf-email" data-i18n="form.email">Email</label>
+                        <input id="cf-email" name="email" type="email" placeholder="correo@dominio.com" data-i18n-ph="form.email_ph" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="cf-msg" data-i18n="form.msg">Mensaje</label>
+                        <textarea id="cf-msg" name="message" placeholder="Cuéntame sobre el proyecto, club o consultoría..." data-i18n-ph="form.msg_ph" rows="4" required></textarea>
+                    </div>
                     <button type="submit" class="btn-primary" data-i18n="contact.btn">Enviar mensaje</button>
+                    <p id="form-status" class="form-status" aria-live="polite"></p>
                 </form>
             </div>
         </div>
