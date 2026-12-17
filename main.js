@@ -1425,8 +1425,8 @@ document.addEventListener("DOMContentLoaded", () => {
             "es": { country: "Uruguay", role: "Preparador Físico. Coordinación de programas de acondicionamiento y readaptación en el fútbol profesional uruguayo.", year: "Trayectoria Local" },
             "en": { country: "Uruguay", role: "Fitness Coach. Coordination of conditioning and rehabilitation programs in Uruguayan professional football.", year: "Local Career" },
             "pt": { country: "Uruguai", role: "Preparador Físico. Coordenação de programas de condicionamento e readaptação no futebol profissional uruguaio.", year: "Trajetória Local" },
-            club: "MUFP / Canadian SC / Carrasco Polo Club",
-            logos: ["assets/squads/MUFP.png", "assets/squads/Canadian.png", "assets/squads/Carrasco.png"]
+            club: "MUFP / Canadian SC",
+            logos: ["assets/squads/MUFP.png", "assets/squads/Canadian.png"]
         }
     };
 

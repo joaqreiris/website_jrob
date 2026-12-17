@@ -139,7 +139,7 @@
 
         // Paradas en orden cronológico. clubs = data-club de los escudos.
         const stops = [
-            { code: "UY", year: "2016", years: "2016—19", clubs: ["Canadian Soccer Club", "Mutual Uruguaya de Futbolistas Profesionales", "Carrasco Polo Club"], name: "Canadian SC · MUFP · Carrasco Polo" },
+            { code: "UY", year: "2016", years: "2016—19", clubs: ["Canadian Soccer Club", "Mutual Uruguaya de Futbolistas Profesionales"], name: "Canadian SC · MUFP" },
             { code: "ES", year: "2020", clubs: ["San Bartolomé CF"], dx: -6, dy: -6 },
             { code: "IT", year: "2022", clubs: ["Udinese Calcio"], dx: -4, dy: -10 },
             { code: "ES", year: "2023", clubs: ["Vélez Club de Fútbol"], dx: 2, dy: 8 },
