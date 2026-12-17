@@ -31,9 +31,15 @@ El sitio se publica desde el repo, así que sin push no hay deploy. (Trabajo en 
 
 - **Paleta**: definida en `:root` de `redesign.css`. Acento = **coral quemado `#FF5C3A`**
   (variable `--primary`). Fondos casi-negros (`--bg #08090C`, `--surface`). Hairlines 1px (`--line`).
-- **Tipografías**: `Inter Tight` (display/títulos), `Inter` (cuerpo),
-  `Instrument Serif` italic (acentos editoriales, palabras destacadas en `<em>`),
-  `JetBrains Mono` (etiquetas, datos, kickers). Cargadas desde Google Fonts.
+- **Tipografías** (dic. 2026, propuesta «Estadio»): viven en **`tipografia.css`**, que se carga
+  ÚLTIMA en las 4 páginas y pisa a `redesign.css` y a las hojas de cada página.
+  `Big Shoulders Display` en mayúsculas para títulos grandes y cifras (`--font-poster`),
+  `Archivo` para texto y títulos chicos, `IBM Plex Mono` solo para etiquetas y datos.
+  Acento de un título grande = palabra en **contorno** (hero, cierres) o en **coral**
+  (títulos de sección). **Ya no se usa la itálica serif** (Instrument Serif): un `<em>`
+  en texto corrido va en negrita normal. Un título grande nuevo se agrega a la lista
+  de selectores de `tipografia.css`. Ojo: `.about-hero h1` (redesign.css) le gana a
+  `.about-hero-title` por especificidad.
 - **Geometría**: radios pequeños (4–8px), mucho whitespace, bordes hairline, sin glows.
 - **Fotos**: tratamiento `.duotone` (escala de grises + tinte coral). Mantenerlo para cohesión.
 - **No** añadir frameworks (React, Tailwind, jQuery…), **no** añadir gradientes llamativos,

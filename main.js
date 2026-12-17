@@ -574,7 +574,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "met.s7_l4_p": "Se modifica la tarea, no el objetivo. El plan es flexible; el rumbo, no.",
             "met.s7_note": "Rigurosidad científica con <em>sentido común</em> y flexibilidad al contexto.",
             "met.close_title": "Para profundizar en el <em>modelo de trabajo</em>, hablemos.",
-            "footer.rights": "&copy; 2026 Joaquín Reiris · Performance · Football — Todos los derechos reservados."
+            "footer.rights": "© 2026 Joaquín Reiris · Performance · Football — Todos los derechos reservados."
         },
         "en": {
             "nav.home": "Home",
@@ -923,7 +923,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "met.s7_l4_p": "The task is modified, not the objective. The plan is flexible; the course is not.",
             "met.s7_note": "Scientific rigor with <em>common sense</em> and flexibility to context.",
             "met.close_title": "To go deeper into the <em>working model</em>, let's talk.",
-            "footer.rights": "&copy; 2026 Joaquín Reiris · Performance · Football — All rights reserved."
+            "footer.rights": "© 2026 Joaquín Reiris · Performance · Football — All rights reserved."
         },
         "pt": {
             "nav.home": "Início",
@@ -1272,7 +1272,7 @@ document.addEventListener("DOMContentLoaded", () => {
             "met.s7_l4_p": "Modifica-se a tarefa, não o objetivo. O plano é flexível; o rumo, não.",
             "met.s7_note": "Rigor científico com <em>bom senso</em> e flexibilidade ao contexto.",
             "met.close_title": "Para aprofundar no <em>modelo de trabalho</em>, vamos conversar.",
-            "footer.rights": "&copy; 2026 Joaquín Reiris · Performance · Football — Todos os direitos reservados."
+            "footer.rights": "© 2026 Joaquín Reiris · Performance · Football — Todos os direitos reservados."
         }
     };
 
