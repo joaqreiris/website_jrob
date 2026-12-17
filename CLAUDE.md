@@ -47,7 +47,7 @@ El sitio se publica desde el repo, así que sin push no hay deploy. (Trabajo en 
 
 ## Reglas de contenido
 
-- **Los datos son reales y vienen del CV** (UY/IT pasaporte, base Camboya, 9 clubes).
+- **Los datos son reales y vienen del CV** (UY/IT pasaporte, base Camboya, 8 clubes).
   NO inventar métricas, fechas, porcentajes ni logros. Si falta un dato, preguntar.
 - **Trayectoria/clubes** (sobre-mi.html) son HTML estático. Al cambiar de club:
   actualizar `sobre-mi.html` (lista + marquee), los Casos de `index.html`,
@@ -109,4 +109,4 @@ El ES es la fuente de verdad del copy; EN y PT reflejan fielmente el ES.
   (la ciudad —Phnom Penh— se quitó del sitio a pedido; no volver a mostrarla)
 - Club actual: MOI Kompong Dewa FC (Premier League de Camboya), 2025–26 —
   rol: **Director de Rendimiento** (EN Performance Director · PT Diretor de Rendimento)
-- Cifras del Home: 9 clubes · **5 países** (UY, ES, IT, EAU, KH) · 12 temporadas
+- Cifras del Home: 8 clubes (Carrasco Polo se quitó de la web, dic. 2026) · **5 países** (UY, ES, IT, EAU, KH) · 12 temporadas
