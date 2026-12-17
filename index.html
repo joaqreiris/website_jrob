@@ -57,6 +57,7 @@
     <link rel="preload" as="image" href="assets/fotos/1T3A6444.jpg">
     <link rel="stylesheet" href="redesign.css">
     <link rel="stylesheet" href="tipografia.css">
+    <link rel="stylesheet" href="animaciones.css">
 </head>
 <body data-screen-label="01 Home">
 
@@ -97,6 +98,10 @@
     <!-- ============================== HERO ============================== -->
     <section id="home" class="hero" data-screen-label="Hero">
         <div class="hero-overlay"></div>
+        <video class="hero-video" autoplay muted loop playsinline preload="metadata" poster="assets/fotos/1T3A6444.jpg" aria-hidden="true">
+            <source src="assets/video/hero-campo.mp4" type="video/mp4">
+        </video>
+        <div class="hero-rec" aria-hidden="true"><i></i><span class="r1" data-i18n="hero.rec1">MD−4 · Acciones defensivas</span><span class="r2" data-i18n="hero.rec2">7 v 4 · Contrapresión</span></div>
 
         <div class="hero-content" data-aos="fade-up" data-aos-duration="900">
             <div class="hero-main">
@@ -126,7 +131,7 @@
     <section id="about" class="about" data-screen-label="About">
         <div class="container">
             <div class="about-grid">
-                <div class="about-image duotone" data-aos="fade-right">
+                <div class="about-image duotone">
                     <img src="assets/fotos/IMG_4376.JPG" alt="Joaquín Reiris">
                     <div class="image-accent"></div>
                 </div>
@@ -210,22 +215,35 @@
 
     <!-- ============================== EXPERIENCE — World Map ============================== -->
     <section id="experience" class="experience" data-screen-label="Experience">
+        <!-- Recorrido: en tablet/escritorio la etapa queda fija y la línea avanza con el scroll (animaciones.js) -->
+        <div class="route-track">
+        <div class="route-stage">
         <div class="container">
-            <div class="section-header" data-aos="fade-up">
+            <div class="section-header">
                 <span class="section-subtitle" data-i18n="exp.subtitle">Trayectoria global</span>
                 <h2 class="section-title" data-i18n="exp.title">Experiencia <span>internacional</span></h2>
-                <p class="header-desc" data-i18n="exp.desc">Departamentos de rendimiento en cuatro continentes — desde la Serie A italiana hasta la Primera División de Emiratos Árabes Unidos.</p>
+                <p class="header-desc" data-i18n="exp.desc">Departamentos de rendimiento en tres continentes — desde la Serie A italiana hasta la Primera División de Emiratos Árabes Unidos.</p>
+                <div class="route-year" aria-hidden="true">2016</div>
             </div>
 
-            <div id="map-container" class="map-wrapper" data-aos="zoom-in">
+            <div id="map-container" class="map-wrapper">
                 <div class="map-overlay">
                     <div id="map-tooltip" class="map-tooltip"></div>
                 </div>
                 <div id="world-map"></div>
+                <div class="route-card" aria-hidden="true">
+                    <img src="assets/squads/Canadian.png" alt="">
+                    <div><div class="rc-club"></div><div class="rc-role"></div><div class="rc-meta"></div></div>
+                </div>
             </div>
+            <div class="route-progress" aria-hidden="true"><i></i></div>
+        </div>
+        </div>
+        </div>
 
-            <!-- Tira de escudos por país -->
-            <div class="exp-logos" data-aos="fade-up">
+        <div class="container">
+            <!-- Tira de escudos por país (animaciones.js la convierte en tira continua) -->
+            <div class="exp-logos">
                 <div class="exp-logo" tabindex="0" data-club="MOI Kompong Dewa FC" data-role-es="Director de Rendimiento" data-role-en="Performance Director" data-role-pt="Diretor de Rendimento">
                     <img src="assets/squads/MOI_Kompong_Dewa.png" alt="MOI Kompong Dewa FC">
                     <span class="exp-logo-c" data-i18n="country.cambodia">Camboya</span>
@@ -454,6 +472,7 @@
     </script>
     <!-- main.js original: dibuja el mapa mundial, gestiona idiomas, tooltips, modal y nodos del modelo holístico -->
     <script src="main.js"></script>
+    <script src="animaciones.js"></script>
     <!-- blog.js: renderiza las entradas del blog desde posts.json -->
     <script src="blog.js"></script>
     <!-- Popup de rol sobre los escudos de Experiencia -->

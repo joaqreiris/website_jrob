@@ -1,0 +1,246 @@
+/* =========================================================
+   ANIMACIONES (dic. 2026) — acompaña a animaciones.js
+   Se carga después de tipografia.css. Para quitarlas: borrar
+   este archivo, animaciones.js y sus <link>/<script>.
+   ========================================================= */
+
+/* ---------- 6 · Transición entre páginas (Chrome, Edge, Safari) ---------- */
+@view-transition { navigation: auto; }
+.navbar { view-transition-name: navbar; }
+::view-transition-old(root) { animation: vt-out .22s ease both; }
+::view-transition-new(root) { animation: vt-in .5s cubic-bezier(.2,.7,.1,1) both; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { opacity: 0; transform: translateY(18px); } }
+
+/* ---------- 1 · Hero con video ---------- */
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  z-index: 0;
+  pointer-events: none;
+  animation: hero-zoom 14s ease-out both;
+}
+@keyframes hero-zoom { from { transform: scale(1.08); } to { transform: scale(1); } }
+/* el ::after (oscurecido) tiene que quedar encima del video */
+.hero::after { z-index: 1; }
+.hero-content, .scroll-indicator { z-index: 2; }
+
+.hero-rec {
+  position: absolute;
+  right: 6.5rem; /* deja libre el botón de WhatsApp */
+  bottom: 2.6rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: .55rem;
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--text-2);
+}
+.hero-rec i {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--primary);
+  animation: rec-blink 1.6s ease-in-out infinite;
+}
+@keyframes rec-blink { 50% { opacity: .2; } }
+.hero-rec .r2 { display: none; }
+.hero-rec.is-second .r1 { display: none; }
+.hero-rec.is-second .r2 { display: inline; }
+
+/* ---------- 2 · Fotos que se revelan + parallax ---------- */
+.anim-ready .reveal-clip {
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 1.25s cubic-bezier(.7,0,.2,1);
+}
+.anim-ready .reveal-clip.in { clip-path: inset(0 0 0 0); }
+.anim-ready .reveal-clip { overflow: hidden; }
+.anim-ready .reveal-clip img { transform: scale(1.12); will-change: transform; }
+/* AOS ya no mueve estas fotos: el recorte las presenta */
+.anim-ready .about-image[data-aos] { opacity: 1 !important; transform: none !important; }
+
+/* ---------- 3 · Recorrido sobre el mapa ---------- */
+.route-year,
+.route-card,
+.route-progress { display: none; }
+
+.route-layer { pointer-events: none; }
+.route-line {
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 6px rgba(255,92,58,.45));
+}
+.route-ghost {
+  fill: none;
+  stroke: rgba(255,255,255,.16);
+  stroke-width: 1.2;
+  stroke-dasharray: 3 6;
+}
+.route-dot {
+  fill: var(--bg);
+  stroke: var(--text-3);
+  stroke-width: 2;
+  transition: fill .35s ease, stroke .35s ease;
+}
+.route-stop.on .route-dot { fill: var(--primary); stroke: var(--text); }
+.route-pulse { fill: var(--primary); opacity: 0; transform-box: fill-box; transform-origin: center; }
+.route-stop.now .route-pulse { animation: route-pulse 1.8s ease-out infinite; }
+@keyframes route-pulse { 0% { opacity: .6; transform: scale(1); } 100% { opacity: 0; transform: scale(3.4); } }
+
+/* Modo recorrido: la sección se queda fija mientras avanza la línea */
+.route-on .route-track { height: 330vh; position: relative; }
+.route-on .route-stage {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-top: 64px;
+}
+/* encabezado compacto: título en una línea a la izquierda, el año a la derecha */
+.route-on .route-stage .section-header {
+  position: relative;
+  max-width: none;
+  text-align: left;
+  margin: 0 0 1.25rem;
+  padding-right: 15rem;
+}
+.route-on .route-stage .section-title { margin-bottom: .4rem; }
+.route-on .route-stage .header-desc { margin: 0; max-width: 46rem; }
+.route-on .map-wrapper { margin-bottom: 0; padding: 1.25rem; }
+.route-on #world-map { height: calc(100vh - 400px); min-height: 280px; }
+.route-on path.country.active-country { fill: #3A2723; }
+.route-on path.country.active-country.lit { fill: var(--primary); }
+
+.route-on .route-year {
+  display: block;
+  position: absolute;
+  right: 0;
+  bottom: -.1em;
+  font-family: var(--font-poster);
+  font-weight: 900;
+  font-size: clamp(4rem, 9vw, 8rem);
+  line-height: .8;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--text-3);
+}
+.route-on .route-card {
+  display: flex;
+  position: absolute;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 2;
+  width: min(380px, 44%);
+  gap: 1rem;
+  align-items: center;
+  padding: 1.1rem 1.3rem;
+  background: rgba(17,19,24,.92);
+  border: 1px solid var(--line-2);
+  border-radius: var(--radius);
+  backdrop-filter: blur(8px);
+}
+.route-card img { width: 52px; height: 52px; object-fit: contain; flex: none; }
+.route-card img.white-logo { filter: brightness(0) invert(1); }
+.route-card .rc-club {
+  font-family: var(--font-poster);
+  font-weight: 800;
+  font-size: 1.5rem;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--text);
+}
+.route-card .rc-role {
+  font-family: var(--font-mono);
+  font-size: .7rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-top: .35rem;
+}
+.route-card .rc-meta { font-size: .85rem; color: var(--text-3); margin-top: .15rem; }
+.route-card.swap { animation: rc-swap .45s cubic-bezier(.2,.7,.1,1); }
+@keyframes rc-swap { from { opacity: 0; transform: translateY(10px); } }
+.route-on .route-progress {
+  display: block;
+  height: 2px;
+  margin-top: 1rem;
+  background: var(--line);
+  position: relative;
+}
+.route-progress i { position: absolute; inset: 0 auto 0 0; width: 0; background: var(--primary); }
+
+@media (max-height: 1000px) {
+  .route-on .route-stage .header-desc { display: none; }
+  .route-on #world-map { height: calc(100vh - 300px); }
+}
+@media (max-width: 1100px) {
+  .route-on .route-stage .section-header { padding-right: 10rem; }
+  .route-on .route-year { font-size: clamp(3.4rem, 8vw, 5rem); }
+}
+
+/* ---------- 4 · Microciclo ---------- */
+.anim-ready .cycle-grid .cd-bar {
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform .9s cubic-bezier(.2,.8,.2,1), filter .25s ease;
+}
+.anim-ready .cycle-grid.bars-in .cd-bar { transform: scaleY(1); }
+.anim-ready .cycle-grid .cd-bar .pct { opacity: 0; transition: opacity .4s ease; }
+.anim-ready .cycle-grid.bars-in .cd-bar .pct { opacity: 1; }
+.cycle-grid .cycle-day:nth-child(1) .cd-bar, .cycle-grid .cycle-day:nth-child(1) .pct { transition-delay: 0s; }
+.cycle-grid .cycle-day:nth-child(2) .cd-bar, .cycle-grid .cycle-day:nth-child(2) .pct { transition-delay: .14s; }
+.cycle-grid .cycle-day:nth-child(3) .cd-bar, .cycle-grid .cycle-day:nth-child(3) .pct { transition-delay: .28s; }
+.cycle-grid .cycle-day:nth-child(4) .cd-bar, .cycle-grid .cycle-day:nth-child(4) .pct { transition-delay: .42s; }
+.cycle-grid .cycle-day:nth-child(5) .cd-bar, .cycle-grid .cycle-day:nth-child(5) .pct { transition-delay: .56s; }
+.cycle-grid .cycle-day:nth-child(6) .cd-bar, .cycle-grid .cycle-day:nth-child(6) .pct { transition-delay: .70s; }
+.cycle-grid .cycle-day:nth-child(7) .cd-bar, .cycle-grid .cycle-day:nth-child(7) .pct { transition-delay: .84s; }
+
+/* ---------- 5 · Escudos en tira continua ---------- */
+.exp-logos.is-marquee {
+  display: block;
+  overflow: hidden;
+  border: 0;
+  background: none;
+  border-radius: 0;
+  -webkit-mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+          mask: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+.exp-track {
+  display: flex;
+  gap: .75rem;
+  width: max-content;
+  animation: exp-slide 42s linear infinite;
+}
+.exp-logos.is-marquee:hover .exp-track,
+.exp-logos.is-marquee:focus-within .exp-track { animation-play-state: paused; }
+@keyframes exp-slide { to { transform: translateX(calc(-50% - .375rem)); } }
+.exp-logos.is-marquee .exp-logo {
+  width: 170px;
+  flex: none;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: border-color .3s ease, transform .3s ease, background .3s ease;
+}
+.exp-logos.is-marquee .exp-logo:hover,
+.exp-logos.is-marquee .exp-logo:focus-visible { border-color: var(--primary); transform: translateY(-4px); }
+.exp-logos.is-marquee .exp-logo img { filter: grayscale(1) brightness(1.25); transition: filter .3s ease; }
+.exp-logos.is-marquee .exp-logo img.white-logo { filter: brightness(0) invert(.85); }
+.exp-logos.is-marquee .exp-logo:hover img { filter: none; }
+.exp-logos.is-marquee .exp-logo:hover img.white-logo { filter: brightness(0) invert(1); }
+
+/* ---------- Movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  .hero-video { display: none; }
+  .exp-track { animation: none; }
+}
