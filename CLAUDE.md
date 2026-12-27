@@ -108,5 +108,8 @@ El ES es la fuente de verdad del copy; EN y PT reflejan fielmente el ES.
 - Base actual: Camboya · Pasaporte: Uruguay / Italia
   (la ciudad —Phnom Penh— se quitó del sitio a pedido; no volver a mostrarla)
 - Club actual: MOI Kompong Dewa FC (Premier League de Camboya), 2025–26 —
-  rol: **Director de Rendimiento** (EN Performance Director · PT Diretor de Rendimento)
+  rol: **Jefe de Rendimiento y Preparador Físico** (EN Head of Performance & Fitness Coach ·
+  PT Chefe de Rendimento e Preparador Físico). Convención de cargos (dic. 2026): en ES
+  «Jefe de Rendimiento» (nunca «Head of Performance» ni «Director»); Udinese y Vélez son
+  «Entrenador de Fuerza y Acondicionamiento» (EN Strength & Conditioning Coach), sin «readaptador».
 - Cifras del Home: 8 clubes (Carrasco Polo se quitó de la web, dic. 2026) · **5 países** (UY, ES, IT, EAU, KH) · 12 temporadas
